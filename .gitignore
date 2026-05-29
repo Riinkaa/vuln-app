@@ -1,0 +1,11 @@
+# Exclude PT AI metadata and logs
+.ai/
+.ptai/
+*.aiproj.json
+
+# Exclude IDE and System files
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.env
